@@ -1,0 +1,12 @@
+:root {
+    --yellow: #ffc107;
+}
+
+body {
+    background-color: #000000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+}
